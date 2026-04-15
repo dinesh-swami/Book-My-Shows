@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 const initialRegisterState = {
   name: "",
@@ -13,6 +13,10 @@ const initialLoginState = {
 
 export function AuthForm({ mode, onSubmit, pending }) {
   const [form, setForm] = useState(mode === "register" ? initialRegisterState : initialLoginState);
+
+  useEffect(() => {
+    setForm(mode === "register" ? initialRegisterState : initialLoginState);
+  }, [mode]);
 
   function handleChange(event) {
     const { name, value } = event.target;

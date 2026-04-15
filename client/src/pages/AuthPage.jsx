@@ -39,8 +39,8 @@ export function AuthPage() {
         <p className="eyebrow">Backend Ninja track</p>
         <h1>Secure login, role-based panels, and conflict-safe seat booking.</h1>
         <p>
-          This frontend is optional for the assignment, but it demonstrates the protected flow end
-          to end on top of the upgraded backend.
+          Login is required to book your seat.Please sign in to your account to proceed with the booking.
+          This ensures a secure and seamless booking experience.
         </p>
 
         <div className="auth-switch">
@@ -63,11 +63,11 @@ export function AuthPage() {
         <div className="helper-block">
           <strong>Seeded admin login</strong>
           <span>
-            <code>admin@bookmyticket.local</code> / <code>Admin@123</code>
+            {/* <code>admin@Example.local</code> / <code>Admin@123</code> */}
           </span>
         </div>
 
-        <Link className="ghost-link" to="/">
+        <Link className="ghost-link" to="/" style={{ marginTop: "15px" }}>
           Back to booking overview
         </Link>
       </div>
