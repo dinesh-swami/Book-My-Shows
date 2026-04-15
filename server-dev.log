@@ -1,8 +1,0 @@
-
-> book-my-ticket@1.0.0 dev:server
-> npm run dev --workspace server
-
-
-> server@1.0.0 dev
-> nodemon src/index.js
-
